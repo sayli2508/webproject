@@ -1,2 +1,2 @@
 # webproject
-It is web app.I use html css for degining the ui.And for adding functionality i use javascript.
+This is a simple and interactive web application built using HTML, CSS, and JavaScript. The app fetches real-time data from an external API and dynamically displays the results on the webpage. It demonstrates how to integrate APIs into a frontend project without any backend. The design is styled with responsive CSS to provide a clean and user-friendly interface. This project showcases skills in DOM manipulation, asynchronous JavaScript (fetch), and API integration, making it a great example of practical web development.
